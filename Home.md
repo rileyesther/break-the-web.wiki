@@ -24,6 +24,8 @@ Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van
 
 ![Screenshot 2024-04-17 at 00 18 07](https://github.com/rileyesther/break-the-web/assets/144009597/e8a7709d-90ae-48ff-bd08-a9e425dc21ad)
 
-Zoals te zien is op de foto is de fcp op de mobiele versie van de website aanzienlijk trager
+Zoals te zien is op de foto is de FCP op de mobiele versie van de website aanzienlijk trager 8,3s om precies te zijn en dit gaat alleen maar over de kleine plaatjes en teksten. 
+
+De gotere teksten en plaatsjes hebben maar liefst 15,9s nodig om in te laden. Voor een bedrijf zo groot als Pinterest is vind ik dit persoonlijk schandlig en hoop dat zij hier snel verandering in gaan brengen.
 
 
