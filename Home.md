@@ -17,4 +17,11 @@ Vervolgens hebben we het grootste plaatje of tekst dat moet worden geladen, waar
 
 # Testbevindingen mobiele versie
 
+## Performance test en internet snelheid
+
+Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van pinterest, maar na de resultaten van de testen die ik heb uitgevoerd op de mobiele versie is het toch misschien tijd om daar verandering in te brengen.
+
+
+![Screenshot 2024-04-17 at 00 18 07](https://github.com/rileyesther/break-the-web/assets/144009597/e8a7709d-90ae-48ff-bd08-a9e425dc21ad)
+
 
