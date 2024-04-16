@@ -14,3 +14,7 @@ Laten we dit plaatje eens in eenvoudige bewoordingen uitleggen:
 Het eerste punt, genaamd 'FCP' ofwel 'First Contentful Paint', laat zien hoe lang het duurt voordat de eerste tekst of afbeeldingen op het scherm verschijnen. Volgens de test is dit op de dekstop versie 2,7 seconden. Dat is niet meteen rampzalig, maar er is zeker ruimte voor verbetering.
 
 Vervolgens hebben we het grootste plaatje of tekst dat moet worden geladen, waarvoor de test aangeeft dat dit 5,9 seconden duurde. Maar net als bij de 'first contentful paint' ervaar ik persoonlijk geen problemen met de laadtijd van de website.
+
+# Testbevindingen mobiele versie
+
+
