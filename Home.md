@@ -28,4 +28,10 @@ Zoals te zien is op de foto is de FCP op de mobiele versie van de website aanzie
 
 De gotere teksten en plaatsjes hebben maar liefst 15,9s nodig om in te laden. Voor een bedrijf zo groot als Pinterest is vind ik dit persoonlijk schandlig en hoop dat zij hier snel verandering in gaan brengen.
 
+## Javascript
+
+Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de hele website als het ware verdween. Geen enkele pagina wilde laden. Ik heb de pagina vele malen opnieuw geprobeerd in te laden maar desondanks mijn vele pogingen was de gehele Pinterest website er niet meer. Door deze bevinding vraag ik me nu wel af hoe de website daadwerkelijk is gebouwd, ik had namelijk verwacht dat een paar buttons het bijvoorbeeld niet meer zouden doen maar de gehele website is toch wel merkwaardig.
+
+![Screenshot 2024-04-19 at 01 12 12](https://github.com/rileyesther/break-the-web/assets/144009597/49862d87-d886-4064-8df0-02b7340866d5)
+
 
