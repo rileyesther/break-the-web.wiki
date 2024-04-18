@@ -35,3 +35,5 @@ Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de
 ![Screenshot 2024-04-19 at 01 12 12](https://github.com/rileyesther/break-the-web/assets/144009597/49862d87-d886-4064-8df0-02b7340866d5)
 
 
+
+
