@@ -34,6 +34,12 @@ Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de
 
 ![Screenshot 2024-04-19 at 01 12 12](https://github.com/rileyesther/break-the-web/assets/144009597/49862d87-d886-4064-8df0-02b7340866d5)
 
+## Afbeeldingen
+
+Het komt als geen verassing wat voor resultaten uit deze test kwamen aangezien Pinterest een en al afbeeldingen is. Alle afbeeldingen waren zoals verwacht verdwenen maar alle functies die met de afbeelding te maken hadden deden het wel nog. Zo kon ik nog wel op de afbeelding klikken desondanks er niks te zien was, ik kon de afbeelding nog steeds opslaan en een comment achter laten als ik dat zou willen. Al en al werkt Pinterest nog prima zonder afbeeldingen het maakt het zelfs nog spannender nu je niet eens weet wat je bijvoorbeeld opslaat.
+
+
+
 
 
 
