@@ -42,7 +42,9 @@ Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van
 
 
 Performance:
-De mobiele versie van Pinterest scoorde een magere 26 op het gebied van prestaties. First Contenful Paint(FCP): Het duurde 8,4 seconden voordat enige inhoud van de pagina zichtbaar werd.
+De mobiele versie van Pinterest scoorde een magere 26 op het gebied van prestaties. 
+
+**First Contenful Paint(FCP)**: Het duurde 8,4 seconden voordat enige inhoud van de pagina zichtbaar werd.
 
 **Largest Contentful Paint(LCP)**: Het duurde maar liefst 21,2 seconden voordat de grootste inhoud werd geladen.
 
