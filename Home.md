@@ -14,9 +14,20 @@ Als eerste ben ik met mijn groepje gaan kijken naar de snelheid van de website. 
 
 Laten we dit plaatje eens in eenvoudige bewoordingen uitleggen:
 
-Het eerste punt, genaamd 'FCP' ofwel 'First Contentful Paint', laat zien hoe lang het duurt voordat de eerste tekst of afbeeldingen op het scherm verschijnen. Volgens de test is dit op de dekstop versie 2,7s. Dat is niet meteen rampzalig, maar er is zeker ruimte voor verbetering.
+Performance:
+Op de desktop versie van Pinterest werd een score van 31.
 
-Vervolgens hebben we het grootste plaatje of tekst dat moet worden geladen, waarvoor de test aangeeft dat dit 8,8s duurde. Maar net als bij de 'first contentful paint' ervaar ik persoonlijk geen problemen met de laadtijd van de website.
+First Contentful Paint(FCP): Het kostte 2,2 seconden voordat de eerste inhoud opkwam nadat de website was geladen.
+
+Largest Contentful Paint(LCP): Het duurde 4,7 seconden voordat het grootste stuk inhoud op het scherm te voorschijn kwam.
+
+Total Blocking Time(TBT): In totaal werd de browser voor 1.540 milliseconden geblokkeerd door taken met prioriteit.
+
+Cumulative Layout Shift(CLS): Er waren geen onverwachte layout shifts.
+
+Speed Index: De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
+
+
 
 # Testbevindingen mobiele versie
 
@@ -30,9 +41,17 @@ Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van
 ![Screenshot 2024-04-19 at 10 54 35](https://github.com/rileyesther/break-the-web/assets/144009597/a76e016b-9885-4437-baee-b18150b01731)
 
 
-Zoals te zien is op de foto is de FCP op de mobiele versie van de website aanzienlijk trager 8,3s om precies te zijn en dit gaat alleen maar over de kleine plaatjes en teksten. 
+Performance:
+De mobiele versie van Pinterest scoorde een magere 26 op het gebied van prestaties. First Contenful Paint(FCP): Het duurde 8,4 seconden voordat enige inhoud van de pagina zichtbaar werd.
 
-De gotere teksten en plaatsjes hebben maar liefst 15,9s nodig om in te laden. Voor een bedrijf zo groot als Pinterest is vind ik dit persoonlijk schandlig en hoop dat zij hier snel verandering in gaan brengen.
+Largest Contentful Paint(LCP): Het duurde maar liefst 21,2 seconden voordat de grootste inhoud werd geladen.
+
+Total Blocking Time(TBT): Tijdens het laden van de pagina werden er in totaal 2530 milliseconden aan blokkeringen gevonden.
+
+Cumulative Layout Shift(CLS): Er was een lichte verschuiving in de layout met een score van 0.003, wat niet rampzalig is.
+
+Speed index: De totale snelheidsindex is 13,7 seconden.
+
 
 ## Javascript
 
