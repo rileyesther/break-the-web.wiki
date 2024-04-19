@@ -33,6 +33,8 @@ De gotere teksten en plaatsjes hebben maar liefst 15,9s nodig om in te laden. Vo
 Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de hele website als het ware verdween. Geen enkele pagina wilde laden. Ik heb de pagina vele malen opnieuw geprobeerd in te laden maar desondanks mijn vele pogingen was de gehele Pinterest website er niet meer. Door deze bevinding vraag ik me nu wel af hoe de website daadwerkelijk is gebouwd, ik had namelijk verwacht dat een paar buttons het bijvoorbeeld niet meer zouden doen maar de gehele website is toch wel merkwaardig.
 
 
+
+
 ## Afbeeldingen
 
 Het komt als geen verassing wat voor resultaten uit deze test kwamen aangezien Pinterest een en al afbeeldingen is. Alle afbeeldingen waren zoals verwacht verdwenen maar alle functies die met de afbeelding te maken hadden deden het wel nog. Zo kon ik nog wel op de afbeelding klikken desondanks er niks te zien was, ik kon de afbeelding nog steeds opslaan en een comment achter laten als ik dat zou willen. Al en al werkt Pinterest nog prima zonder afbeeldingen het maakt het zelfs nog spannender nu je niet eens weet wat je bijvoorbeeld opslaat.
