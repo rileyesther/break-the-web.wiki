@@ -17,15 +17,15 @@ Laten we dit plaatje eens in eenvoudige bewoordingen uitleggen:
 Performance:
 Op de desktop versie van Pinterest werd een score van 31.
 
-First Contentful Paint(FCP): Het kostte 2,2 seconden voordat de eerste inhoud opkwam nadat de website was geladen.
+**First Contentful Paint(FCP)**: Het kostte 2,2 seconden voordat de eerste inhoud opkwam nadat de website was geladen.
 
-Largest Contentful Paint(LCP): Het duurde 4,7 seconden voordat het grootste stuk inhoud op het scherm te voorschijn kwam.
+**Largest Contentful Paint(LCP)**: Het duurde 4,7 seconden voordat het grootste stuk inhoud op het scherm te voorschijn kwam.
 
-Total Blocking Time(TBT): In totaal werd de browser voor 1.540 milliseconden geblokkeerd door taken met prioriteit.
+**Total Blocking Time(TBT)**: In totaal werd de browser voor 1.540 milliseconden geblokkeerd door taken met prioriteit.
 
-Cumulative Layout Shift(CLS): Er waren geen onverwachte layout shifts.
+**Cumulative Layout Shift(CLS)**: Er waren geen onverwachte layout shifts.
 
-Speed Index: De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
+**Speed Index**: De totale snelheidsindex van de pagina was 4,5 seconden. Dit is beter dan de mobiele versie.
 
 
 
@@ -44,13 +44,13 @@ Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van
 Performance:
 De mobiele versie van Pinterest scoorde een magere 26 op het gebied van prestaties. First Contenful Paint(FCP): Het duurde 8,4 seconden voordat enige inhoud van de pagina zichtbaar werd.
 
-Largest Contentful Paint(LCP): Het duurde maar liefst 21,2 seconden voordat de grootste inhoud werd geladen.
+**Largest Contentful Paint(LCP)**: Het duurde maar liefst 21,2 seconden voordat de grootste inhoud werd geladen.
 
-Total Blocking Time(TBT): Tijdens het laden van de pagina werden er in totaal 2530 milliseconden aan blokkeringen gevonden.
+**Total Blocking Time(TBT)**: Tijdens het laden van de pagina werden er in totaal 2530 milliseconden aan blokkeringen gevonden.
 
-Cumulative Layout Shift(CLS): Er was een lichte verschuiving in de layout met een score van 0.003, wat niet rampzalig is.
+**Cumulative Layout Shift(CLS)**: Er was een lichte verschuiving in de layout met een score van 0.003, wat niet rampzalig is.
 
-Speed index: De totale snelheidsindex is 13,7 seconden.
+**Speed index**: De totale snelheidsindex is 13,7 seconden.
 
 
 ## Javascript
