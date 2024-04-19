@@ -40,6 +40,21 @@ Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de
 
 ![Screenshot 2024-04-19 at 10 47 11](https://github.com/rileyesther/break-the-web/assets/144009597/8d97036d-db95-4e07-9748-5ca9c7cc4aac)
 
+### Oplossingen 
+Er zijn een aantal dingen die Pinterest kan veranderen waardoor hun website wel zou kunnen werken.
+
+## Tips voor het laten werken van een website zonder JavaScript
+
+1. **Progressive Enhancement**: bouw de website zodanig dat het basisonderdeel zonder JavaScript werkt en voeg vervolgens met JavaScript extra functionaliteiten toe. Op deze manier hebben gebruikers zonder JavaScript nog steeds toegang tot de essentiële functies.
+
+2. **Semantische HTML**: Gebruik semantische HTML-tags om de structuur van hun pagina's duidelijk te maken. Dit zorgt ervoor dat de inhoud begrijpelijk blijft, zelfs als JavaScript niet beschikbaar is.
+
+3. **CSS voor Interactie**: Gebruik CSS om eenvoudige interactieve elementen te creëren, zoals hover-effecten en menu's. Dit kan veel van de basisfunctionaliteit bieden zonder dat JavaScript nodig is.
+
+4. **Server-side Rendering (SSR)**: Overweeg server-side rendering voor dynamische content. Hierdoor kan de server de pagina renderen voordat deze naar de browser wordt verzonden, waardoor JavaScript niet vereist is voor het weergeven van inhoud.
+
+
+
 
 
 ## Afbeeldingen
