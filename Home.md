@@ -41,6 +41,8 @@ Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de
 ![Screenshot 2024-04-19 at 10 47 11](https://github.com/rileyesther/break-the-web/assets/144009597/8d97036d-db95-4e07-9748-5ca9c7cc4aac)
 
 Oplossingen 
+
+
 Er zijn een aantal dingen die Pinterest kan veranderen waardoor hun website wel zou kunnen werken:
 
 1. **Progressive Enhancement**: bouw de website zodanig dat het basisonderdeel zonder JavaScript werkt en voeg vervolgens met JavaScript extra functionaliteiten toe. Op deze manier hebben gebruikers zonder JavaScript nog steeds toegang tot de essentiële functies.
