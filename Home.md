@@ -9,6 +9,9 @@ Als eerste ben ik met mijn groepje gaan kijken naar de snelheid van de website. 
 
 ![Screenshot 2024-04-16 at 23 48 03](https://github.com/rileyesther/break-the-web/assets/144009597/fd3ced3a-ce6d-4227-a469-e4b45bf9280a)
 
+![Screenshot 2024-04-19 at 10 54 24](https://github.com/rileyesther/break-the-web/assets/144009597/1e08977e-04d0-4eb8-a6b8-c9ba349847e9)
+
+
 Laten we dit plaatje eens in eenvoudige bewoordingen uitleggen:
 
 Het eerste punt, genaamd 'FCP' ofwel 'First Contentful Paint', laat zien hoe lang het duurt voordat de eerste tekst of afbeeldingen op het scherm verschijnen. Volgens de test is dit op de dekstop versie 2,7s. Dat is niet meteen rampzalig, maar er is zeker ruimte voor verbetering.
@@ -23,6 +26,9 @@ Zoals ik al eerder heb vermeld gaat mijn voorkeur uit naar de mobiele versie van
 
 
 ![Screenshot 2024-04-17 at 00 18 07](https://github.com/rileyesther/break-the-web/assets/144009597/e8a7709d-90ae-48ff-bd08-a9e425dc21ad)
+
+![Screenshot 2024-04-19 at 10 54 35](https://github.com/rileyesther/break-the-web/assets/144009597/a76e016b-9885-4437-baee-b18150b01731)
+
 
 Zoals te zien is op de foto is de FCP op de mobiele versie van de website aanzienlijk trager 8,3s om precies te zijn en dit gaat alleen maar over de kleine plaatjes en teksten. 
 
