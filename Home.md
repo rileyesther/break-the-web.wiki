@@ -32,6 +32,7 @@ De gotere teksten en plaatsjes hebben maar liefst 15,9s nodig om in te laden. Vo
 
 Wat ik heel opmerkelijk vond was zodra ik javascript uitschakelde op chrome , de hele website als het ware verdween. Geen enkele pagina wilde laden. Ik heb de pagina vele malen opnieuw geprobeerd in te laden maar desondanks mijn vele pogingen was de gehele Pinterest website er niet meer. Door deze bevinding vraag ik me nu wel af hoe de website daadwerkelijk is gebouwd, ik had namelijk verwacht dat een paar buttons het bijvoorbeeld niet meer zouden doen maar de gehele website is toch wel merkwaardig.
 
+![Screenshot 2024-04-19 at 10 47 11](https://github.com/rileyesther/break-the-web/assets/144009597/8d97036d-db95-4e07-9748-5ca9c7cc4aac)
 
 
 
